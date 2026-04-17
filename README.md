@@ -181,9 +181,7 @@ A lightweight Node.js/Express API connects to PostgreSQL via a connection pool, 
 To run locally, create `server/.env`:
 
 ```
-DATABASE_URL=postgresql://<user>:<password>@<host>/<db>?sslmode=require
-PORT=5000
-JWT_SECRET=your_secret_here
+DATABASE_URL=postgresql://neondb_owner:npg_6AktcIhQeYf8@ep-fragrant-unit-amazks2z-pooler.c-5.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
 ```
 
 ```bash
