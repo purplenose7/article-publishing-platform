@@ -112,7 +112,7 @@ Returns the follower count for a user. Used in the recommended authors query to 
 ### Trending feed: conditional aggregation
 Uses conditional aggregation to compute likes and bookmarks in a single pass over the interactions table, avoiding multiple joins or repeated scans.
 
-```sql
+```sql 
 SELECT a.id, a.title, u.username AS author,
        COUNT(CASE WHEN i.is_liked = TRUE THEN 1 END) AS likes,
        COUNT(CASE WHEN i.is_bookmarked = TRUE THEN 1 END) AS bookmarks,
